@@ -33,6 +33,8 @@ using var worker = new Worker(model, BackendType.GPUCompute);
 
 The converter uses internal APIs of Inference Engine, so each release supports one Inference Engine version. This release supports 2.6.1.
 
+[AI Model Hub](https://github.com/julienkay/tools.doji.model-hub) converts the ONNX models it downloads with this package, in the Editor and in players.
+
 ## Development
 
 Open `projects/ONNX Model Loader` in Unity to work on the package and run its EditMode tests.
