@@ -5,7 +5,7 @@
   "description": "A runtime ONNX model loader for Unity Inference Engine",
   "unity": "6000.3",
   "dependencies": {
-    "tools.doji.formats.onnx": "1.0.0",
+    "tools.doji.formats.onnx": "0.1.0",
     "com.unity.ai.inference": "2.6.1"
   },
   "author": {
