@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-02
+
 ### Added
 
 - `OnnxModelLoader.Save(path, sentisPath, quantization, beforeSave)` converts an ONNX model to a .sentis file without holding all weights in memory, quantized or not: each weight is read, quantized and written one at a time. `beforeSave` can change the model before it is written, for example to fix input shapes.
@@ -31,7 +33,3 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - The converter types moved from namespace `Unity.InferenceEngine` to `Doji.AI.InferenceEngine`. Only an `InternalsVisibleTo` attribute still compiles into the Sentis assembly.
 - Requires Unity 6000.3 or later, like `tools.doji.formats.onnx`.
 - `OnnxModelLoader.Load` reads the file with `OnnxModelData` and builds float32 and int32 constants on the file buffer without a copy. Float32 models load faster. The model keeps the file buffer while it lives.
-
-## [1.0.0] - 2025-10-27
-
-- Initial Release
