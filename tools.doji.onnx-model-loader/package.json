@@ -6,7 +6,10 @@
   "unity": "6000.3",
   "dependencies": {
     "tools.doji.formats.onnx": "0.1.0",
-    "com.unity.ai.inference": "2.6.1"
+    "com.unity.ai.inference": "2.6.1",
+    "com.unity.burst": "1.8.17",
+    "com.unity.collections": "2.4.3",
+    "com.unity.mathematics": "1.2.1"
   },
   "author": {
     "name": "Doji Technologies",
